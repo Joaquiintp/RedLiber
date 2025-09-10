@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Asociación Civil Duarte y Quirós - Egresados del Colegio Nacional de Monserrat" />
+    <title>Asociación Civil Duarte y Quirós</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <!-- Header -->
+      <header class="header">
+        <nav class="nav">
+          <div class="nav-container">
+            <div class="nav-logo">
+              <h1>MONSERRATENSES</h1>
+              <p>Asociación Civil Duarte y Quirós</p>
+            </div>
+            <ul class="nav-menu">
+              <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+              <li><a href="#institucional" class="nav-link">Institucional</a></li>
+              <li><a href="#tarjeta-beneficios" class="nav-link">Tarjeta de Beneficios</a></li>
+              <li><a href="#noticias" class="nav-link">Noticias</a></li>
+              <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </nav>
+      </header>
+
+      <!-- Main Content -->
+      <main class="main">
+        <!-- Sección Inicio (Hero - Fija) -->
+        <section id="inicio" class="section hero">
+          <div class="container">
+            <div class="hero-content">
+              <div class="hero-text">
+                <h1>Vos también podés ser parte</h1>
+                <h2>Siempre Monserratenses</h2>
+                <p class="hero-description">
+                  Somos una Asociación formada por ex estudiantes del Colegio Nacional de Monserrat con el propósito de darle una visibilidad institucional al estamento y trabajar en la extensión de su legado humanista.
+                </p>
+                <div class="hero-actions">
+                  <a href="#" class="btn btn-primary">ASOCIÁTE VOS TAMBIÉN</a>
+                  <a href="#tarjeta-beneficios" class="btn btn-secondary">VER BENEFICIOS</a>
+                </div>
+              </div>
+              <div class="hero-image">
+                <img src="/images/Monse1.png" alt="Colegio Nacional de Monserrat" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contenido que se mueve -->
+        <div class="content-sections">
+          <!-- Sección Tarjeta de Beneficios -->
+        <section id="tarjeta-beneficios" class="section benefits">
+          <div class="container">
+            <div class="section-header">
+              <h2>Tarjeta de Beneficios Monserratenses</h2>
+              <p>Descubrí todos los descuentos y prestaciones profesionales exclusivos para asociados</p>
+            </div>
+            
+            <div class="benefits-intro">
+              <div class="benefit-card-preview">
+                <div class="card-design" id="interactive-card">
+                  <div class="card-chip"></div>
+                  <div class="card-header">
+                    <h3>TARJETA MONSERRATENSES</h3>
+                    <p>Asociación Civil Duarte y Quirós</p>
+                  </div>
+                  <div class="card-body">
+                    <p>Beneficios exclusivos para egresados del Colegio Nacional de Monserrat</p>
+                  </div>
+                  <div class="card-number">**** **** **** 2025</div>
+                  <div class="card-glow"></div>
+                </div>
+              </div>
+              <div class="benefits-description">
+                <h3>Beneficios que nos unen</h3>
+                <p>Como parte de nuestra misión de fortalecer los lazos entre egresados, presentamos la Tarjeta de Beneficios Monserratenses. Una iniciativa que te brinda acceso a descuentos exclusivos y prestaciones profesionales especialmente negociadas para nuestra comunidad.</p>
+                <ul class="benefits-highlights">
+                  <li>Descuentos en comercios locales y nacionales</li>
+                  <li>Prestaciones profesionales entre egresados</li>
+                  <li>Beneficios en educación y capacitación</li>
+                  <li>Descuentos en eventos y actividades culturales</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Categorías de Beneficios -->
+            <div class="benefits-categories">
+              <div class="category-tabs">
+                <button class="tab-btn active" data-category="comercios">Comercios y Servicios</button>
+                <button class="tab-btn" data-category="profesionales">Prestaciones Profesionales</button>
+                <button class="tab-btn" data-category="educacion">Educación</button>
+                <button class="tab-btn" data-category="salud">Salud y Bienestar</button>
+                <button class="tab-btn" data-category="turismo">Turismo y Recreación</button>
+              </div>
+
+              <!-- Comercios y Servicios -->
+              <div class="benefits-grid active" id="comercios">
+                <div class="benefit-item">
+                  <div class="benefit-icon">🛍️</div>
+                  <h4>Comercios Locales</h4>
+                  <p class="discount">15% de descuento</p>
+                  <p>En una amplia red de comercios adheridos en Córdoba y alrededores.</p>
+                </div>
+                <div class="benefit-item">
+                  <div class="benefit-icon">🚗</div>
+                  <h4>Automotriz</h4>
+                  <p class="discount">10-20% de descuento</p>
+                  <p>Talleres mecánicos, lubricentros y servicios automotrices.</p>
+                </div>
+                <div class="benefit-item">
+                  <div class="benefit-icon">🏠</div>
+                  <h4>Hogar y Construcción</h4>
+                  <p class="discount">12% de descuento</p>
+                  <p>Materiales de construcción, decoración y servicios para el hogar.</p>
+                </div>
+                <div class="benefit-item">
+                  <div class="benefit-icon">👕</div>
+                  <h4>Indumentaria</h4>
+                  <p class="discount">15-25% de descuento</p>
+                  <p>Ropa, calzado y accesorios en tiendas seleccionadas.</p>
+                </div>
+              </div>
+
+              <!-- Prestaciones Profesionales -->
+              <div class="benefits-grid" id="profesionales">
+                <div class="benefit-item">
+                  <div class="benefit-icon">⚖️</div>
+                  <h4>Servicios Jurídicos</h4>
+                  <p class="discount">20% de descuento</p>
+                  <p>Asesoramiento legal en diversas especialidades por egresados abogados.</p>
+                </div>
+                <div class="benefit-item">
+                  <div class="benefit-icon">💼</div>
+                  <h4>Consultoría Empresarial</h4>
+                  <p class="discount">15% de descuento</p>
+                  <p>Servicios de consultoría, auditoría y asesoramiento empresarial.</p>
+                </div>
+                <div class="benefit-item">
+                  <div class="benefit-icon">🏗️</div>
+                  <h4>Arquitectura e Ingeniería</h4>
+                  <p class="discount">10-15% de descuento</p>
+                  <p>Proyectos arquitectónicos, cálculos estructurales y supervisión de obras.</p>
+                </div>
+                <div class="benefit-item">
+                  <div class="benefit-icon">📊</div>
+                  <h4>Contabilidad</h4>
+                  <p class="discount">20% de descuento</p>
+                  <p>Servicios contables, liquidación de sueldos y asesoramiento fiscal.</p>
+                </div>
+              </div>
+
+              <!-- Educación -->
+              <div class="benefits-grid" id="educacion">
+                <div class="benefit-item">
+                  <div class="benefit-icon">🎓</div>
+                  <h4>Cursos y Capacitaciones</h4>
+                  <p class="discount">15-30% de descuento</p>
+                  <p>Cursos de idiomas, capacitaciones profesionales y talleres especializados.</p>
+                </div>
+                <div class="benefit-item">
+                  <div class="benefit-icon">📚</div>
+                  <h4>Librerías y Material Educativo</h4>
+                  <p class="discount">10% de descuento</p>
+                  <p>Libros, material de estudio y artículos educativos.</p>
+                </div>
+                <div class="benefit-item">
+                  <div class="benefit-icon">💻</div>
+                  <h4>Tecnología Educativa</h4>
+                  <p class="discount">12% de descuento</p>
+                  <p>Software educativo, plataformas de e-learning y equipamiento tecnológico.</p>
+                </div>
+              </div>
+
+              <!-- Salud y Bienestar -->
+              <div class="benefits-grid" id="salud">
+                <div class="benefit-item">
+                  <div class="benefit-icon">🏥</div>
+                  <h4>Servicios Médicos</h4>
+                  <p class="discount">15-25% de descuento</p>
+                  <p>Consultas médicas, estudios y tratamientos con profesionales egresados.</p>
+                </div>
+                <div class="benefit-item">
+                  <div class="benefit-icon">💊</div>
+                  <h4>Farmacias</h4>
+                  <p class="discount">10% de descuento</p>
+                  <p>Medicamentos y productos de farmacia en establecimientos adheridos.</p>
+                </div>
+                <div class="benefit-item">
+                  <div class="benefit-icon">🏋️</div>
+                  <h4>Deportes y Fitness</h4>
+                  <p class="discount">20% de descuento</p>
+                  <p>Gimnasios, clubes deportivos y actividades recreativas.</p>
+                </div>
+              </div>
+
+              <!-- Turismo y Recreación -->
+              <div class="benefits-grid" id="turismo">
+                <div class="benefit-item">
+                  <div class="benefit-icon">🏨</div>
+                  <h4>Alojamiento</h4>
+                  <p class="discount">15-20% de descuento</p>
+                  <p>Hoteles, cabañas y alojamientos turísticos en destinos seleccionados.</p>
+                </div>
+                <div class="benefit-item">
+                  <div class="benefit-icon">🍽️</div>
+                  <h4>Gastronomía</h4>
+                  <p class="discount">10-15% de descuento</p>
+                  <p>Restaurantes, bares y servicios gastronómicos.</p>
+                </div>
+                <div class="benefit-item">
+                  <div class="benefit-icon">🎭</div>
+                  <h4>Entretenimiento</h4>
+                  <p class="discount">20% de descuento</p>
+                  <p>Teatros, cines, espectáculos y eventos culturales.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cómo obtener la tarjeta -->
+            <div class="how-to-get">
+              <h3>¿Cómo obtener tu Tarjeta de Beneficios?</h3>
+              <div class="steps">
+                <div class="step">
+                  <div class="step-number">1</div>
+                  <h4>Asociate</h4>
+                  <p>Completá el formulario de asociación y mantené tu cuota al día.</p>
+                </div>
+                <div class="step">
+                  <div class="step-number">2</div>
+                  <h4>Solicitá tu tarjeta</h4>
+                  <p>Contactanos para solicitar tu tarjeta de beneficios personalizada.</p>
+                </div>
+                <div class="step">
+                  <div class="step-number">3</div>
+                  <h4>¡Disfrutá los beneficios!</h4>
+                  <p>Presentá tu tarjeta en comercios adheridos y accedé a descuentos exclusivos.</p>
+                </div>
+              </div>
+              <div class="cta-section">
+                <a href="#" class="btn btn-primary">SOLICITAR TARJETA</a>
+                <a href="#contacto" class="btn btn-outline">MÁS INFORMACIÓN</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Otras secciones existentes -->
+        <section id="institucional" class="section">
+          <div class="container">
+            <h2>Institucional</h2>
+            <div class="institutional-grid">
+              <div class="institutional-item">
+                <h3>Misión</h3>
+                <p>Nuestra misión es generar un espacio de participación e integración y cumplir con los objetivos para los que la asociación fue creada.</p>
+              </div>
+              <div class="institutional-item">
+                <h3>Visión</h3>
+                <p>Buscamos consolidarnos como una asociación que refleje el pensamiento de todas las promociones consustanciadas con el legado recibido del colegio.</p>
+              </div>
+              <div class="institutional-item">
+                <h3>Valores</h3>
+                <p>El compromiso secular con la comunidad monserratense, la transparencia, el esfuerzo y la ética de la gestión.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="noticias" class="section">
+          <div class="container">
+            <h2>Noticias y Novedades</h2>
+            <div class="news-grid">
+              <article class="news-item">
+                <h3>Conferencia: La importancia de difundir el legado histórico</h3>
+                <p>Próxima conferencia sobre el legado histórico de los jesuitas...</p>
+              </article>
+              <article class="news-item">
+                <h3>335° Aniversario del Colegio Nacional de Monserrat</h3>
+                <p>Celebramos un nuevo aniversario de nuestra querida institución...</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="contacto" class="section">
+          <div class="container">
+            <h2>Contacto</h2>
+            <div class="contact-content">
+              <div class="contact-info">
+                <h3>Información de Contacto</h3>
+                <p>Para más información sobre la Tarjeta de Beneficios o cualquier consulta:</p>
+                <div class="contact-item">
+                  <strong>Email:</strong> info@monserratenses.org.ar
+                </div>
+                <div class="contact-item">
+                  <strong>Teléfono:</strong> (0351) 123-4567
+                </div>
+              </div>
+              <form class="contact-form">
+                <input type="text" placeholder="Nombre" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Mensaje" rows="5" required></textarea>
+                <button type="submit" class="btn btn-primary">ENVIAR</button>
+              </form>
+            </div>
+          </div>
+        </section>
+        </div> <!-- Fin content-sections -->
+      </main>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-content">
+            <div class="footer-section">
+              <h3>Asociación Civil Duarte y Quirós</h3>
+              <p>Egresados del Colegio Nacional de Monserrat</p>
+            </div>
+            <div class="footer-section">
+              <h4>Enlaces</h4>
+              <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#institucional">Institucional</a></li>
+                <li><a href="#tarjeta-beneficios">Tarjeta de Beneficios</a></li>
+                <li><a href="#noticias">Noticias</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>&copy; 2025 Asociación Civil Duarte y Quirós. Todos los derechos reservados.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
