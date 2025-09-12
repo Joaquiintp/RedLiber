@@ -128,6 +128,7 @@ body {
   cursor: pointer;
   border: 2px solid transparent;
   text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
 }
 
 .btn-primary {
@@ -251,7 +252,11 @@ body {
    Sección Hero
    ============================================================================ */
 .hero {
-  background: linear-gradient(135deg, var(--background-light) 0%, var(--background-section) 100%);
+  background: url('/images/Monse1.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   padding-top: calc(var(--spacing-2xl) + 80px);
   min-height: 100vh;
   display: flex;
@@ -264,36 +269,38 @@ body {
 }
 
 .hero-content {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  max-width: 1000px;
+  text-align: center;
+  max-width: 800px;
   margin: 0 auto;
+  padding: var(--spacing-xl);
 }
 
 .hero-text {
-  text-align: left;
+  text-align: center;
+  width: 100%;
 }
 
 .hero-text h1 {
   font-size: var(--font-size-3xl);
   font-weight: 700;
-  color: var(--primary-color);
+  color: white;
   margin-bottom: var(--spacing-sm);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 
 .hero-text h2 {
   font-size: var(--font-size-2xl);
   font-weight: 600;
-  color: var(--secondary-color);
+  color: white;
   margin-bottom: var(--spacing-lg);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 
 .hero-image {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  display: none; /* Imagen ahora es fondo de la sección */
 }
 
 .hero-image img {
@@ -311,15 +318,20 @@ body {
 
 .hero-description {
   font-size: var(--font-size-lg);
-  color: var(--text-secondary);
+  color: white;
   margin-bottom: var(--spacing-xl);
   line-height: 1.8;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+  background: rgba(0, 0, 0, 0.3);
+  padding: var(--spacing-md);
+  border-radius: var(--border-radius-md);
+  backdrop-filter: blur(5px);
 }
 
 .hero-actions {
   display: flex;
-  gap: var(--spacing-md);
   justify-content: center;
+  gap: var(--spacing-md);
   flex-wrap: wrap;
 }
 
@@ -846,25 +858,20 @@ body {
   .hero {
     min-height: 100vh;
     padding-top: calc(var(--spacing-xl) + 80px);
+    background-attachment: scroll; /* Mejor rendimiento en móviles */
   }
   
   .hero-content {
-    grid-template-columns: 1fr;
-    gap: var(--spacing-lg);
-    text-align: center;
+    max-width: 90%;
+    padding: var(--spacing-lg);
   }
   
   .hero-text {
     text-align: center;
-    order: 2;
   }
   
   .hero-image {
-    order: 1;
-  }
-  
-  .hero-image img {
-    max-width: 320px;
+    display: none; /* Mantener oculta */
   }
   
   .hero-text h1 {
